@@ -19,7 +19,7 @@ ollama serve
 ## Step 3 — Terminal 2: Start Backend
 
 ```
-cd C:\Users\keert\OneDrive\Desktop\Projects\PROPATH2\backend
+cd backend
 node server.js
 ```
 ✅ You should see:
@@ -34,7 +34,7 @@ node server.js
 ## Step 4 — Terminal 3: Start Frontend
 
 ```
-cd C:\Users\keert\OneDrive\Desktop\Projects\PROPATH2\frontend
+cd frontend
 npm run dev
 ```
 ✅ You should see:
@@ -78,7 +78,7 @@ http://localhost:5173
 
 Instead of steps 2-4, just double-click:
 ```
-C:\Users\keert\OneDrive\Desktop\Projects\PROPATH2\start.bat
+start.bat
 ```
 It opens all 3 windows automatically!
 

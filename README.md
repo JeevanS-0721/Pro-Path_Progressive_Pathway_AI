@@ -29,10 +29,10 @@ ollama serve
 ```
 
 ### 2. Configure backend
-Edit `backend/.env`:
+Copy `backend/.env.example` to `backend/.env`, then configure it:
 ```
 PORT=5000
-MONGO_URI=mongodb://localhost:27017/propath
+MONGODB_URI=mongodb://localhost:27017/propath
 JWT_SECRET=your_secret_key
 OLLAMA_BASE_URL=http://localhost:11434
 OLLAMA_MODEL=qwen3:4b
